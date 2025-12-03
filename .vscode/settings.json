@@ -1,0 +1,20 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 33060,
+            "driver": "MySQL",
+            "name": "LocalSQL",
+            "database": "forex_final",
+            "username": "root",
+            "password": "root123",
+            "connectionTimeout": 30
+        }
+    ]
+}
