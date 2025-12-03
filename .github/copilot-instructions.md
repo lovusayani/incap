@@ -310,7 +310,7 @@ ssh root@157.245.109.48
 ```bash
 cd /root
 git clone https://github.com/lovusayani/incap.git
-cd incap/suimfx/incap
+cd suimfx/suimfx/incap
 ```
 
 #### 3. Setup forexuserapp (Port 8080)
