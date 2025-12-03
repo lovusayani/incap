@@ -309,8 +309,8 @@ ssh root@157.245.109.48
 #### 2. Clone Repository
 ```bash
 cd /root
-git clone https://github.com/YOUR_USERNAME/suimfx-forex.git suimfx
-cd suimfx/incap
+git clone https://github.com/lovusayani/incap.git
+cd incap/suimfx/incap
 ```
 
 #### 3. Setup forexuserapp (Port 8080)
@@ -353,7 +353,7 @@ NODE_ENV=production
 EOF
 
 pnpm build
-pm2 start "pnpm start" --name "admin-dashboard" --cwd /root/suimfx/incap/Admin-Dashboard_-Business-Control-Panel-codebase
+pm2 start "pnpm start" --name "admin-dashboard" --cwd /root/incap/suimfx/incap/Admin-Dashboard_-Business-Control-Panel-codebase
 ```
 
 #### 5. Setup WebSocket Server (Port 6020)
@@ -377,7 +377,7 @@ cd ../websiteapp
 pnpm install
 
 pnpm build
-pm2 start "pnpm start" --name "websiteapp" --cwd /root/suimfx/incap/websiteapp
+pm2 start "pnpm start" --name "websiteapp" --cwd /root/incap/suimfx/incap/websiteapp
 ```
 
 #### 7. Verify All Services Running
@@ -456,11 +456,11 @@ pm2 logs websocket-server
 ### Maintenance Commands
 ```bash
 # Pull latest code updates
-cd /root/suimfx
+cd /root/incap
 git pull
 
 # Rebuild specific service
-cd incap/forexuserapp
+cd suimfx/incap/forexuserapp
 pnpm build
 pm2 restart forexuserapp
 
